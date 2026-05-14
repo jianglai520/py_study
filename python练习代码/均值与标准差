@@ -1,0 +1,16 @@
+import math
+#用户输入
+data = input("输入数据（以空格分开）：").split(" ")
+
+list_a = [float(i) for i in data ]
+
+junzhi = sum(list_a) / len(list_a)
+print("这些数据的平均数为：", junzhi)
+
+a = [(float(i) ** 2) for i in data]
+a_ = sum(a)
+b = (junzhi ** 2) * len(list_a)
+c = (a_ - b) / (len(list_a ) - 1)
+
+s = math.sqrt(c)
+print(f"这些数据的标准差为：{s}")

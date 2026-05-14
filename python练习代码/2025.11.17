@@ -1,0 +1,24 @@
+#输出班级中考试通过的学生名单
+student_info = {}
+
+while True:
+    n = input("请输入学号和成绩(以空格间隔)：")
+    if n == "OVER":
+        break
+    
+    number, score = n.split()
+    number = int(number)
+    score = float(score)
+    student_info[number] = score
+
+#按照成绩从高到低排序，筛选出成绩大于等于60的学生
+pass_students = sorted([(number, score) for number, score in student_info.items() if score >= 60], reverse = True)
+
+for number, score in pass_students:
+    print(f"{number} {score}")
+
+#按照成绩由高到低排序
+poss_students = sorted([[score, number] for number, score in student_info.items()], reverse = True )
+
+for number, socre in poss_students:
+    print(f"{number} {score}")

@@ -1,0 +1,6 @@
+name = input("please your name: ")
+print('Hello,',name)
+age = input("please your age: ")
+print('you are good,',age)
+height = input("please your height: ")
+print('come on,baby.',height)
